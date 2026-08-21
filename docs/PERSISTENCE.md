@@ -1,4 +1,4 @@
-# Persistência local — v1.0.2
+# Persistência local — v1.0.3
 
 ## Local
 

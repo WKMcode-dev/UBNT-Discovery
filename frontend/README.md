@@ -1,4 +1,4 @@
-# Frontend — UBNT Discovery 2026 v1.0.2
+# Frontend — UBNT Discovery 2026 v1.0.3
 
 Interface React + TypeScript + Vite responsável por apresentação, filtros, configurações, animações GSAP, relatórios e visualização da análise do inventário.
 

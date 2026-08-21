@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.3] - 2026-08-21
+
+### Correção de publicação
+- Corrige o cleanup das animações GSAP em `DeviceDetails` e `InventoryDeviceDetails`: o destructor de `useLayoutEffect` agora retorna `void`, compatível com React 19/TypeScript 6.
+- Elimina os erros `TS2345` que interrompiam `frontend:typecheck` no GitHub Actions.
+- Preserva o comportamento visual das animações e não altera discovery, protocolo UDP/TLV, SQLite ou regras de segurança.
+- Atualiza a identificação da aplicação e a documentação de release para `v1.0.3`.
+
 ## [1.0.2] - 2026-08-20
 
 ### Interface

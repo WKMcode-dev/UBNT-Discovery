@@ -8,14 +8,14 @@ interface HeaderProps {
 }
 
 const META: Record<AppPage, { eyebrow: string; title: string }> = {
-  dashboard: { eyebrow: 'Resumo do ambiente · v1.0.2', title: 'Visão geral' },
-  discovery: { eyebrow: 'Descoberta de dispositivos · v1.0.2', title: 'Descoberta na rede' },
-  devices: { eyebrow: 'Inventário local · v1.0.2', title: 'Dispositivos' },
-  history: { eyebrow: 'Registro de alterações · v1.0.2', title: 'Histórico' },
-  diagnostics: { eyebrow: 'Diagnóstico de rede · v1.0.2', title: 'Diagnóstico' },
-  insights: { eyebrow: 'Análise do inventário · v1.0.2', title: 'Análise' },
-  settings: { eyebrow: 'Preferências do aplicativo · v1.0.2', title: 'Configurações' },
-  about: { eyebrow: 'Informações da aplicação · v1.0.2', title: 'Sobre' },
+  dashboard: { eyebrow: 'Resumo do ambiente · v1.0.3', title: 'Visão geral' },
+  discovery: { eyebrow: 'Descoberta de dispositivos · v1.0.3', title: 'Descoberta na rede' },
+  devices: { eyebrow: 'Inventário local · v1.0.3', title: 'Dispositivos' },
+  history: { eyebrow: 'Registro de alterações · v1.0.3', title: 'Histórico' },
+  diagnostics: { eyebrow: 'Diagnóstico de rede · v1.0.3', title: 'Diagnóstico' },
+  insights: { eyebrow: 'Análise do inventário · v1.0.3', title: 'Análise' },
+  settings: { eyebrow: 'Preferências do aplicativo · v1.0.3', title: 'Configurações' },
+  about: { eyebrow: 'Informações da aplicação · v1.0.3', title: 'Sobre' },
 }
 
 export function Header({ page, theme, onToggleTheme }: HeaderProps) {

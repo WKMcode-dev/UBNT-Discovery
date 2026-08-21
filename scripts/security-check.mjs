@@ -111,4 +111,4 @@ if (violations.length) {
   process.exit(1)
 }
 
-console.log('Security check passed: v1.0.2 dependency hygiene, discovery invariants, real-time events/cancellation, CSP, minimal capabilities, bounded notifications/probes, SQLite schema v3, NSIS release target, snapshots and audit guardrails are intact.')
+console.log('Security check passed: v1.0.3 dependency hygiene, discovery invariants, real-time events/cancellation, CSP, minimal capabilities, bounded notifications/probes, SQLite schema v3, NSIS release target, snapshots and audit guardrails are intact.')

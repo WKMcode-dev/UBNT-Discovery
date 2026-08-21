@@ -22,7 +22,9 @@ export function DeviceDetails({ device, onClose }: DeviceDetailsProps) {
   useLayoutEffect(() => {
     if (!motionEnabled || !panelRef.current) return
     const tween = gsap.fromTo(panelRef.current, { x: 28, autoAlpha: 0 }, { x: 0, autoAlpha: 1, duration: 0.28, ease: 'power2.out' })
-    return () => tween.revert()
+    return () => {
+      tween.revert()
+    }
   }, [device.id, motionEnabled])
 
   async function copy(value: string, label: string) {

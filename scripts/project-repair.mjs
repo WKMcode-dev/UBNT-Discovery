@@ -3,7 +3,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
-const releaseVersion = '1.0.2'
+const releaseVersion = '1.0.3'
 
 function fixPackage(relative, isRoot = false) {
   const full = path.join(root, relative)

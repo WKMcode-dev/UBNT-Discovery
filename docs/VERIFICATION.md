@@ -1,8 +1,8 @@
-# Registro de verificação — v1.0.2
+# Registro de verificação — v1.0.3
 
 ## Escopo
 
-A v1.0.2 consolida o hotfix de dependências/cache da v1.0.1 e adiciona uma revisão visual completa de responsividade, recuos e ícones. O transporte UDP/TLV, o SQLite e as regras de segurança da descoberta não foram reescritos.
+A v1.0.3 consolida o hotfix de dependências/cache da v1.0.1 e adiciona uma revisão visual completa de responsividade, recuos e ícones. O transporte UDP/TLV, o SQLite e as regras de segurança da descoberta não foram reescritos.
 
 ## Executado neste ambiente
 
@@ -48,10 +48,10 @@ O `style:check` verifica também geometria do sistema de ícones, contratos de r
 
 ## Configuração
 
-- root package: `1.0.2`;
-- frontend package: `1.0.2`;
-- Cargo package: `1.0.2`;
-- Tauri config: `1.0.2`;
+- root package: `1.0.3`;
+- frontend package: `1.0.3`;
+- Cargo package: `1.0.3`;
+- Tauri config: `1.0.3`;
 - capability: apenas `core:event:default`;
 - target Windows: `nsis`;
 - pacote npm legado `update`: ausente.

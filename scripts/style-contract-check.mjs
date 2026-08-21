@@ -105,6 +105,7 @@ const reactUiSource = walk(srcRoot)
   .map((file) => fs.readFileSync(file, 'utf8'))
   .join('\n')
 check(!/[◫⌁◇◷⌘⚙ⓘ☀☾◎◌⌕★✓]/u.test(reactUiSource), 'UI contains font-dependent glyph icons; use the shared SVG Icon component.')
+check(!/return\s*\(\)\s*=>\s*tween\.revert\(\)/.test(reactUiSource), 'GSAP effect cleanup must return void; wrap tween.revert() in a block.')
 
 if (violations.length) {
   console.error(`Style contract check failed with ${violations.length} violation(s):`)

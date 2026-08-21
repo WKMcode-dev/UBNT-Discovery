@@ -1,6 +1,6 @@
 # 📡 UBNT Discovery 2026
 
-> **v1.0.2 — versão estável** · Tauri + Rust + React + TypeScript + Vite
+> **v1.0.3 — versão estável** · Tauri + Rust + React + TypeScript + Vite
 
 Aplicação desktop independente para **descoberta, inventário, diagnóstico e acompanhamento de dispositivos Ubiquiti/UBNT compatíveis na rede local**, criada a partir de uma necessidade real de bancada: encontrar equipamentos cujo IPv4 não é conhecido antes da configuração.
 
@@ -162,7 +162,7 @@ npm run dev
 
 ## 🩺 Solução de problemas e recuperação
 
-Antes de `npm run dev`, a v1.0.2 executa automaticamente um **project doctor**. Ele valida versões, capability de eventos e detecta cache Rust/Tauri copiado de outra pasta.
+Antes de `npm run dev`, a v1.0.3 executa automaticamente um **project doctor**. Ele valida versões, capability de eventos e detecta cache Rust/Tauri copiado de outra pasta.
 
 Comandos úteis:
 
@@ -220,15 +220,15 @@ O computador de destino não precisa instalar Node.js ou Rust para executar a ap
 Exemplo:
 
 ```powershell
-git tag v1.0.2
-git push origin v1.0.2
+git tag v1.0.3
+git push origin v1.0.3
 ```
 
 Consulte [`docs/RELEASE.md`](docs/RELEASE.md) antes de uma distribuição pública.
 
 ## 🔄 Atualizador
 
-A arquitetura está pronta para receber o updater do Tauri, mas **ele não é ativado nesta release**. Uma atualização automática segura exige uma chave pública de assinatura e endpoints reais de release. Não existem placeholders inseguros no binário 1.0.2.
+A arquitetura está pronta para receber o updater do Tauri, mas **ele não é ativado nesta release**. Uma atualização automática segura exige uma chave pública de assinatura e endpoints reais de release. Não existem placeholders inseguros no binário 1.0.3.
 
 ## 🚫 Fora do escopo da 1.0
 
@@ -257,7 +257,8 @@ Essas ações são mais sensíveis do que discovery/diagnóstico e exigem valida
 - [`docs/RELEASE.md`](docs/RELEASE.md)
 - [`docs/FINAL_SCOPE.md`](docs/FINAL_SCOPE.md)
 - [`docs/TROUBLESHOOTING.md`](docs/TROUBLESHOOTING.md)
-- [`docs/HOTFIX_1.0.2.md`](docs/HOTFIX_1.0.2.md)
+- [`docs/HOTFIX_1.0.1.md`](docs/HOTFIX_1.0.1.md)
+- [`docs/HOTFIX_1.0.3.md`](docs/HOTFIX_1.0.3.md)
 
 ## 📄 Licença
 

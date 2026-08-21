@@ -9,7 +9,7 @@ export function AboutPage() {
       <section className="hero-panel compact surface-panel" data-gsap="reveal">
         <div>
           <p className="eyebrow">Versão estável</p>
-          <h2>UBNT Discovery 2026 · v1.0.2</h2>
+          <h2>UBNT Discovery 2026 · v1.0.3</h2>
           <p>
             Aplicação desktop independente para descoberta, inventário, histórico e diagnóstico local de equipamentos compatíveis com o protocolo UBNT legado.
           </p>
@@ -45,7 +45,7 @@ export function AboutPage() {
       <section className="content-card" data-gsap="reveal">
         <div className="section-heading"><div><span>Segurança</span><strong>Somente leitura</strong></div></div>
         <p>
-          A v1.0.2 não executa shell remoto, SSH, reinicialização nem alteração de configuração. A abertura do painel e os testes de serviço são restritos aos endereços privados ou link-local observados na última descoberta.
+          A v1.0.3 não executa shell remoto, SSH, reinicialização nem alteração de configuração. A abertura do painel e os testes de serviço são restritos aos endereços privados ou link-local observados na última descoberta.
         </p>
       </section>
 

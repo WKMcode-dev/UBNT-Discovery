@@ -1,4 +1,4 @@
-# Matriz de estabilidade visual — v1.0.2
+# Matriz de estabilidade visual — v1.0.3
 
 Esta matriz valida responsividade, recuos de texto, geometria dos ícones e legibilidade sem alterar o núcleo de descoberta.
 

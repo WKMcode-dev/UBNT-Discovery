@@ -1,8 +1,8 @@
-# Matriz de testes — v1.0.2
+# Matriz de testes — v1.0.3
 
 A estratégia combina testes determinísticos, matrizes combinatórias e checks estáticos de segurança. O objetivo não é afirmar cobertura matemática de todos os estados possíveis, mas aumentar sistematicamente as combinações relevantes sem depender apenas do caminho feliz.
 
-## UI / responsividade — v1.0.2
+## UI / responsividade — v1.0.3
 
 A validação geométrica usa um harness sintético com as 9 superfícies principais:
 
@@ -50,7 +50,7 @@ Matriz principal existente:
 
 Valida limites, deduplicação e remoção de controles.
 
-### Análise — baseline v0.6.0 preservada na v1.0.2
+### Análise — baseline v0.6.0 preservada na v1.0.3
 
 Cobertura direta:
 
@@ -79,7 +79,7 @@ Matriz de opções:
 - múltiplas falhas + discovery antigo → offline;
 - evidência insuficiente → unknown.
 
-### Real-time discovery — v1.0.2
+### Real-time discovery — v1.0.3
 
 - upsert do dispositivo recebido por evento adiciona a primeira ocorrência e substitui a mesma identidade/MAC;
 - cancelamento usa token atômico e não altera o pacote UDP;

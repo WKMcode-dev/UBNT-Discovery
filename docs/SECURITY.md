@@ -1,4 +1,4 @@
-# Modelo de segurança — v1.0.2
+# Modelo de segurança — v1.0.3
 
 ## Objetivo
 

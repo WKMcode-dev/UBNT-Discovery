@@ -1,4 +1,4 @@
-# Compatibilidade com o utilitário legado — v1.0.2
+# Compatibilidade com o utilitário legado — v1.0.3
 
 O código decompilado do utilitário antigo foi usado apenas para compreender interoperabilidade. Ele **não faz parte do repositório novo**.
 
@@ -16,8 +16,8 @@ A implementação moderna acrescenta broadcast específico por interface, retrie
 
 ## Caminhos administrativos antigos
 
-A análise histórica mostrou que o software antigo possuía autenticação/ações administrativas. Esses caminhos **não foram portados na v1.0.2**. O parser de discovery só materializa respostas próprias de discovery, e a aplicação continua read-only para os dispositivos.
+A análise histórica mostrou que o software antigo possuía autenticação/ações administrativas. Esses caminhos **não foram portados na v1.0.3**. O parser de discovery só materializa respostas próprias de discovery, e a aplicação continua read-only para os dispositivos.
 
-## v1.0.2
+## v1.0.3
 
 Snapshots, auditoria e Análise operam somente sobre dados já persistidos. Não adicionam novos comandos ao protocolo da antena.

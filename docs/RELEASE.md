@@ -1,4 +1,4 @@
-# Guia de publicação — v1.0.2
+# Guia de publicação — v1.0.3
 
 ## 1. Validação local
 
@@ -30,10 +30,10 @@ Fluxo sugerido:
 
 ```powershell
 git add -A
-git commit -m "release: v1.0.2"
+git commit -m "release: v1.0.3"
 git push origin main
-git tag v1.0.2
-git push origin v1.0.2
+git tag v1.0.3
+git push origin v1.0.3
 ```
 
 ## 3. Assinatura de código
@@ -44,7 +44,7 @@ Nunca coloque chaves privadas no repositório.
 
 ## 4. Auto-update
 
-O updater não está ativo na v1.0.2. Antes de ativá-lo, configure:
+O updater não está ativo na v1.0.3. Antes de ativá-lo, configure:
 
 1. chave privada de assinatura mantida fora do repositório;
 2. chave pública correspondente no aplicativo;

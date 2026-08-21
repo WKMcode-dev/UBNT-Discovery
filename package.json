@@ -1,6 +1,6 @@
 {
   "name": "ubnt-discovery-2026",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "private": true,
   "description": "Modern read-only discovery, inventory, history, network diagnostics, snapshots and local network insights desktop tool for Ubiquiti/UBNT devices using Tauri, Rust, React and TypeScript.",
   "scripts": {

@@ -1,4 +1,4 @@
-# Guia de estudo — v1.0.2
+# Guia de estudo — v1.0.3
 
 Uma ordem recomendada para entender o projeto:
 

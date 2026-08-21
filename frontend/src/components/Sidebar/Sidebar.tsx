@@ -25,7 +25,7 @@ export function Sidebar({ page, onPageChange }: SidebarProps) {
         <div className="brand-mark" aria-hidden="true">U</div>
         <div>
           <strong>UBNT Discovery</strong>
-          <span>2026 · v1.0.2</span>
+          <span>2026 · v1.0.3</span>
         </div>
       </div>
 

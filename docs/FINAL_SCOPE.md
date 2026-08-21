@@ -1,6 +1,6 @@
-# Escopo final — v1.0.2
+# Escopo final — v1.0.3
 
-A v1.0.2 encerra o escopo inicial do UBNT Discovery 2026 como ferramenta **read-only de discovery, inventário e diagnóstico local**.
+A v1.0.3 encerra o escopo inicial do UBNT Discovery 2026 como ferramenta **read-only de discovery, inventário e diagnóstico local**.
 
 ## Incluído
 

@@ -1,6 +1,6 @@
 [package]
 name = "ubnt-discovery-2026"
-version = "1.0.2"
+version = "1.0.3"
 description = "Network discovery, device intelligence, diagnostics, snapshots and local operations backend for UBNT Discovery 2026"
 authors = ["Wryell Kenneth Machado"]
 edition = "2021"

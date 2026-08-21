@@ -1,0 +1,48 @@
+name: Release Windows
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release-windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: './backend -> target'
+      - name: Install dependencies
+        run: npm install
+      - name: Project doctor
+        run: npm run doctor
+      - name: Runtime dependency audit
+        run: npm run audit:runtime
+      - name: Full verification
+        run: npm run verify:full
+      - name: Build NSIS setup.exe
+        run: npm run build
+      - name: Create GitHub Release and upload installer
+        if: startsWith(github.ref, 'refs/tags/')
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          $installer = Get-ChildItem "backend/target/release/bundle/nsis/*-setup.exe" | Select-Object -First 1
+          if (-not $installer) { throw "NSIS installer not found" }
+          gh release create "${{ github.ref_name }}" "$($installer.FullName)" --generate-notes --title "UBNT Discovery 2026 ${{ github.ref_name }}"
+      - name: Upload workflow artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: UBNT-Discovery-2026-${{ github.ref_name }}
+          path: backend/target/release/bundle/nsis/*-setup.exe
+          if-no-files-found: error

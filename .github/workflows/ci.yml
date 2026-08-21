@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify-windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: './backend -> target'
+      - name: Install dependencies
+        run: npm install
+      - name: Project doctor
+        run: npm run doctor
+      - name: Runtime dependency audit
+        run: npm run audit:runtime
+      - name: Verify frontend, security and Rust
+        run: npm run verify:full
+      - name: Build Windows installer
+        run: npm run build
+      - name: Upload NSIS installer
+        uses: actions/upload-artifact@v4
+        with:
+          name: UBNT-Discovery-2026-Windows
+          path: backend/target/release/bundle/nsis/*-setup.exe
+          if-no-files-found: error

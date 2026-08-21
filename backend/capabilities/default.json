@@ -1,0 +1,11 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "main-window-minimal",
+  "description": "Minimal capability for the main application window. Native discovery is exposed only through explicitly registered Rust commands.",
+  "windows": [
+    "main"
+  ],
+  "permissions": [
+    "core:event:default"
+  ]
+}

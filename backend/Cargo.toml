@@ -1,0 +1,22 @@
+[package]
+name = "ubnt-discovery-2026"
+version = "1.0.2"
+description = "Network discovery, device intelligence, diagnostics, snapshots and local operations backend for UBNT Discovery 2026"
+authors = ["Wryell Kenneth Machado"]
+edition = "2021"
+
+[lib]
+name = "ubnt_discovery_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "=2.6.3", features = [] }
+
+[dependencies]
+tauri = { version = "=2.11.5", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+if-addrs = "0.15.0"
+rusqlite = { version = "0.32", features = ["bundled"] }
+tauri-plugin-opener = "=2.5.4"
+tauri-plugin-notification = "=2.3.3"

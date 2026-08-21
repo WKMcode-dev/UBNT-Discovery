@@ -1,0 +1,60 @@
+{
+  "name": "ubnt-discovery-2026",
+  "version": "1.0.2",
+  "private": true,
+  "description": "Modern read-only discovery, inventory, history, network diagnostics, snapshots and local network insights desktop tool for Ubiquiti/UBNT devices using Tauri, Rust, React and TypeScript.",
+  "scripts": {
+    "dev": "cd backend && npx tauri dev",
+    "build": "cd backend && npx tauri build",
+    "frontend:dev": "npm --prefix frontend run dev",
+    "frontend:typecheck": "npm --prefix frontend run typecheck",
+    "frontend:build": "npm --prefix frontend run build",
+    "frontend:lint": "npm --prefix frontend run lint",
+    "test:frontend": "npm --prefix frontend run test",
+    "test:rust": "cargo test --manifest-path backend/Cargo.toml",
+    "check:rust": "cargo check --manifest-path backend/Cargo.toml",
+    "security:check": "node scripts/security-check.mjs",
+    "verify": "npm run test:frontend && npm run security:check && npm run style:check && npm run frontend:lint && npm run frontend:typecheck",
+    "verify:full": "npm run verify && npm run test:rust && npm run check:rust",
+    "style:check": "node scripts/style-contract-check.mjs",
+    "doctor": "node scripts/project-doctor.mjs",
+    "clean": "node scripts/project-clean.mjs",
+    "repair": "node scripts/project-repair.mjs",
+    "predev": "node scripts/project-doctor.mjs --prepare",
+    "prebuild": "node scripts/project-doctor.mjs --prepare",
+    "audit:runtime": "npm audit --omit=dev --audit-level=high",
+    "preinstall": "node scripts/project-doctor.mjs",
+    "postinstall": "node scripts/project-doctor.mjs"
+  },
+  "keywords": [
+    "tauri",
+    "rust",
+    "react",
+    "typescript",
+    "ubiquiti",
+    "network-discovery",
+    "udp",
+    "networking",
+    "sqlite",
+    "device-inventory",
+    "network-diagnostics",
+    "monitoring",
+    "apipa",
+    "network-insights",
+    "snapshots",
+    "audit-log"
+  ],
+  "author": "Wryell Kenneth Machado",
+  "license": "MIT",
+  "devDependencies": {
+    "@tauri-apps/cli": "2.11.4"
+  },
+  "workspaces": [
+    "frontend"
+  ],
+  "engines": {
+    "node": ">=22 <25",
+    "npm": ">=10"
+  },
+  "packageManager": "npm@10.9.2"
+}

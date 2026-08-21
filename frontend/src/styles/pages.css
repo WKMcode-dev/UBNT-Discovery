@@ -1,0 +1,116 @@
+.dashboard-card { min-width: 0; }
+.dashboard-diagnostics-callout,
+.dashboard-insights-callout { display: flex; min-width: 0; align-items: center; justify-content: space-between; gap: 20px; padding: 16px 18px; }
+.dashboard-diagnostics-callout > div,
+.dashboard-insights-callout > div { display: grid; min-width: 0; gap: 5px; }
+
+.inventory-toolbar,
+.history-toolbar,
+.diagnostic-toolbar,
+.snapshot-create-row { display: flex; width: 100%; min-width: 0; flex-wrap: wrap; gap: 9px; }
+.inventory-search { flex: 1 1 320px; min-width: min(100%, 220px); }
+.inventory-toolbar select, .history-toolbar select, .diagnostic-toolbar select { max-width: 100%; }
+
+.known-device-row { width: 100%; min-width: 0; }
+.known-device-row > div { min-width: 0; }
+.known-device-row strong, .known-device-row small, .known-device-row code { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.annotation-form { min-width: 0; }
+.annotation-form input, .annotation-form textarea { width: 100%; max-width: 100%; }
+.tag-list { display: flex; min-width: 0; flex-wrap: wrap; gap: 4px; }
+.tag-list span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.bench-mode-card { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 14px; padding: 16px 18px; border-radius: 12px; }
+.bench-mode-card > div:nth-child(2) { min-width: 0; }
+.diagnostic-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(245px, 100%), 1fr)); gap: 12px; }
+.interface-card { min-width: 0; padding: 15px; border-radius: 12px; }
+.interface-card-heading { display: flex; min-width: 0; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.interface-card-heading > div { min-width: 0; }
+.interface-card-heading strong, .interface-card-heading small { overflow-wrap: anywhere; }
+.diagnostic-list div { min-width: 0; }
+.diagnostic-list dd { max-width: 65%; overflow-wrap: anywhere; }
+.health-overview { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.health-card { min-width: 0; min-height: 110px; padding: 14px; border-radius: 10px; }
+.monitoring-sample { min-width: 0; }
+.monitoring-sample > div { min-width: 0; }
+
+.diagnostics-summary { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); min-width: 0; }
+.diagnostics-summary > div { min-width: 0; }
+.diagnostics-summary strong { overflow-wrap: anywhere; }
+.diagnostics-sockets summary { min-width: 0; }
+.diagnostics-sockets summary small { min-width: 0; overflow-wrap: anywhere; }
+.diagnostics-hex { max-width: 100%; overflow-x: auto; }
+
+.topology-board { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 12px; }
+.topology-lane { min-width: 0; padding: 14px; border-radius: 12px; }
+.topology-lane-heading { min-width: 0; }
+.topology-lane-heading > div { min-width: 0; }
+.topology-device { min-width: 0; grid-template-columns: auto minmax(0, 1fr) auto; }
+.topology-device > div { min-width: 0; }
+.insight-card { min-width: 0; grid-template-columns: auto minmax(0, 1fr); }
+.insight-values span { overflow-wrap: anywhere; white-space: normal; }
+
+.snapshot-grid { display: grid; grid-template-columns: minmax(240px, .8fr) minmax(0, 1.2fr); gap: 14px; }
+.snapshot-list, .snapshot-compare, .snapshot-diff-list { min-width: 0; }
+.snapshot-row { min-width: 0; }
+.snapshot-row > div { min-width: 0; }
+.snapshot-row strong, .snapshot-row small { overflow-wrap: anywhere; }
+.snapshot-selects { min-width: 0; }
+.snapshot-selects select { min-width: 0; }
+.snapshot-diff-row { min-width: 0; grid-template-columns: 70px minmax(0, 1fr) auto; }
+.snapshot-diff-row > div { min-width: 0; }
+.audit-row { min-width: 0; grid-template-columns: 86px minmax(0, 1fr) auto; }
+.audit-row > div { min-width: 0; }
+
+.dashboard-hero { isolation: isolate; }
+.insights-page { min-width: 0; }
+.inventory-details { min-width: 0; }
+
+/* Text must keep a consistent inset from card edges at every density. */
+.dashboard-diagnostics-callout > div,
+.dashboard-insights-callout > div,
+.bench-mode-card > div,
+.interface-card,
+.health-card,
+.topology-lane,
+.insight-copy,
+.snapshot-compare,
+.inventory-details {
+  min-width: 0;
+}
+
+.dashboard-diagnostics-callout p,
+.dashboard-insights-callout p,
+.bench-mode-card p,
+.interface-card p,
+.health-card small,
+.insight-copy p,
+.topology-lane small,
+.snapshot-compare small {
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+}
+
+.health-card span,
+.health-card strong,
+.health-card small {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.diagnostic-list {
+  margin: 12px 0 0;
+}
+
+.diagnostic-list dt,
+.diagnostic-list dd {
+  margin: 0;
+}
+
+.snapshot-create-row input,
+.inventory-toolbar input,
+.history-toolbar select,
+.diagnostic-toolbar select,
+.snapshot-selects select {
+  min-width: 0;
+}

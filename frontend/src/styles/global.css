@@ -1,0 +1,8 @@
+@layer legacy, tokens, base, layout, components, pages, responsive, utilities;
+
+@import './legacy.css' layer(legacy);
+@import './tokens.css' layer(tokens);
+@import './layout.css' layer(layout);
+@import './components.css' layer(components);
+@import './pages.css' layer(pages);
+@import './responsive.css' layer(responsive);
